@@ -12,7 +12,12 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+if(a%2==0):
+    print("EVEN")
+else:
+    print("ODD")
 ## Output
+<img width="312" height="157" alt="WhatsApp Image 2026-12-19 at 8 58 12 PM" src="https://github.com/user-attachments/assets/6bd2bf91-12dd-4423-a324-3913325b3348" />
 
 ## Result
+program exceuted succesfully.
